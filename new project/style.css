@@ -1,0 +1,72 @@
+/* الألوان الأساسية من التصميم */
+:root {
+    --orange: #fb7413;
+    --white: #ffffff;
+    --light-grey: #969fad;
+    --dark-blue: #262e38;
+    --very-dark-blue: #131518;
+}
+
+body {
+    background-color: var(--very-dark-blue);
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: #1e252f;
+    width: 380px;
+    padding: 30px;
+    border-radius: 25px;
+    color: var(--white);
+}
+
+.star-icon {
+    background-color: var(--dark-blue);
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    margin-bottom: 25px;
+}
+
+h1 { font-size: 28px; margin-bottom: 15px; }
+p { color: var(--light-grey); line-height: 1.5; font-size: 15px; }
+
+.ratings {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.rate-btn {
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--dark-blue);
+    color: var(--light-grey);
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.rate-btn:hover { background-color: var(--light-grey); color: white; }
+.rate-btn:focus { background-color: var(--orange); color: white; }
+
+#submit-btn {
+    width: 100%;
+    background-color: var(--orange);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit-btn:hover { background-color: white; color: var(--orange); }
